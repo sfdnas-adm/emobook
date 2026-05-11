@@ -129,11 +129,11 @@ def summarize_arc(arc: Dict[str, Any]) -> Dict[str, Any]:
     else:
         d_note = "agency plays a lighter, background role"
 
-    return {
-        "n_chunks": int(len(v)),
-        "window": int(arc.get("window", 0)),
-        "avg_cov": float(np.nanmean(cov)) if cov.size else 0.0,
-        "intensity": intensity,
+  #  return {
+   #     "n_chunks": int(len(v)),
+    #    "window": int(arc.get("window", 0)),
+     #   "avg_cov": float(np.nanmean(cov)) if cov.size else 0.0,
+      #  "intensity": intensity,
         "a_note": a_note,
         "d_note": d_note,
         "std_v": std_v,
