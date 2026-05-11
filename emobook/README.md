@@ -83,3 +83,5 @@ MIT — free to use, modify, and distribute. should only be used for research an
 
  *If you like this project, give it a ⭐ on GitHub and consider opening a PR.  
 Every contribution — big or small — helps us all understand stories through their emotions.*
+
+## Dveloped by Nagesha Sheshadri
